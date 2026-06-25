@@ -1,0 +1,7 @@
+.env*.local
+.env
+node_modules/
+.next/
+.vercel/
+dist/
+coverage/
