@@ -34,6 +34,11 @@ Upload a room photo, choose a style, receive a simple AI-generated home design p
 - Prefer one clear screen over complex dashboards.
 - Public copy and UI text use UK English.
 
+## Git
+- Remote: git@github.com:mezberg/ai_home_designer.git
+- SSH key: ~/.ssh/github_howtoclosecompany
+- PRs go to `dev` branch. `main` auto-deploys to Vercel (once configured).
+
 ## Engineering Rules
 - Read `PLAN.md` before implementation.
 - Implement through small GitHub issues.
